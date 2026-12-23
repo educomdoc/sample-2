@@ -1,0 +1,6 @@
+{
+  "name": "바른법정교육원",
+  "description": "2026년 5대 법정의무교육 인터넷 강의 수강신청, 사업장 의무대상 자가진단, 온라인 학습 및 수료증 즉시 발급 포털",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
